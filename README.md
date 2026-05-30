@@ -1,3 +1,5 @@
+## Source Code:
+```
 import random
 
 choices = ["rock", "paper", "scissors"]
@@ -51,3 +53,7 @@ else:
     print("The Match is a Draw!")
 
 print("Thanks for playing!")
+```
+## OUTPUT:
+<img width="1473" height="365" alt="Screenshot 2026-05-30 205604" src="https://github.com/user-attachments/assets/7935a6df-2ea3-4a85-92bd-984416fc3677" />
+<img width="1476" height="365" alt="Screenshot 2026-05-30 205759" src="https://github.com/user-attachments/assets/5ef7c799-dcab-49fc-8425-a0ec9ed92ce9" />
